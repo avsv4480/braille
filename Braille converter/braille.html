@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Text to Braille Converter</title>
+  <link rel="stylesheet" href="braille.css" />
+</head>
+<body>
+
+  <h1>📝 Text to Braille Converter ⠃</h1>
+
+  <textarea id="textInput" placeholder="Type text here..."></textarea><br/>
+
+  <button onclick="convertToBraille()">Convert to Braille</button>
+  <button onclick="speakBraille()">🔊 Speak</button>
+  <button onclick="startVoiceInput()">🎤 Speak Input</button>
+
+  <div class="output" id="brailleOutput">Your Braille will appear here...</div>
+
+  <script src="braille.js"></script>
+</body>
+</html>
